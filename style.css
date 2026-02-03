@@ -1,0 +1,87 @@
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💕</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      width: 320px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      color: #ff4d6d;
+    }
+    .question {
+      margin: 15px 0;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e63956;
+    }
+    .result {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #ff4d6d;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Will You Be My Valentine? 💖</h2>
+
+  <div class="question">
+    <p>1. Do you like me? 🥰</p>
+    <input type="radio" name="q1"> Yes 😍<br>
+    <input type="radio" name="q1"> Of course ❤️
+  </div>
+
+  <div class="question">
+    <p>2. Will you go on a date with me? 🌹</p>
+    <input type="radio" name="q2"> Yes 💕<br>
+    <input type="radio" name="q2"> Definitely 😘
+  </div>
+
+  <div class="question">
+    <p>3. Final answer 😌</p>
+    <input type="radio" name="q3"> YES, be my Valentine 💘<br>
+    <input type="radio" name="q3"> YES, forever 💍
+  </div>
+
+  <button onclick="showLove()">Submit 💌</button>
+
+  <div class="result" id="result"></div>
+</div>
+
+<script>
+  function showLove() {
+    document.getElementById("result").innerHTML =
+      "Yayyy! You just made my day 💖🥹";
+  }
+</script>
+
+</body>
+</html>
